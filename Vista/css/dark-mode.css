@@ -1,0 +1,267 @@
+/* =====================================================
+   MODO OSCURO - Cafetería
+   Paleta café oscura que respeta la identidad visual
+   ===================================================== */
+
+[data-theme="dark"] {
+    /* Fondos principales - café muy oscuro */
+    --color-one: #1A0F08;
+    --color-two: #F5C89A;
+    --color-three: #C8865A;
+
+    /* Sidebar oscuro cálido */
+    --sidebar-bg: #231208;
+    --sidebar-text: #E8C9A0;
+    --sidebar-hover: #7B4A2D;
+    --sidebar-active: #5C3317;
+    --sidebar-bar: #A0622A;
+    --sidebar-submenu-bg: #1A0D06;
+
+    /* Formularios */
+    --form-color: #E8C9A0;
+
+    /* Accentos */
+    --accent-color: #C8865A;
+    --border-color: #4A2E18;
+}
+
+/* ---- Body & fondo general ---- */
+[data-theme="dark"] body,
+[data-theme="dark"] html {
+    background-color: var(--color-one);
+    color: #E8C9A0;
+}
+
+/* ---- Navbar superior ---- */
+[data-theme="dark"] .navbar-info {
+    background-color: #1A0F08;
+    border-bottom: 1px solid var(--border-color);
+}
+[data-theme="dark"] .navbar-info a {
+    color: #C8865A;
+}
+[data-theme="dark"] .navbar-info a:hover {
+    color: #F5C89A;
+    background-image: radial-gradient(circle, rgba(200, 134, 90, .15), transparent 80%);
+}
+
+/* ---- Sidebar lateral ---- */
+[data-theme="dark"] .nav-lateral,
+[data-theme="dark"] .nav-lateral-content {
+    background-color: var(--sidebar-bg);
+    border-right: 1px solid var(--border-color);
+}
+[data-theme="dark"] .nav-lateral-avatar figcaption {
+    color: var(--sidebar-text);
+}
+[data-theme="dark"] .nav-lateral-avatar img {
+    border-color: #4A2E18;
+}
+[data-theme="dark"] .nav-lateral-menu ul li a {
+    color: var(--sidebar-text);
+}
+[data-theme="dark"] .nav-lateral-menu ul li a:hover {
+    background-color: var(--sidebar-hover);
+    color: #FFF;
+}
+[data-theme="dark"] .nav-lateral-menu ul li a.active {
+    background-color: var(--sidebar-active);
+    color: #FFF;
+}
+[data-theme="dark"] .nav-lateral-menu ul li ul {
+    background: var(--sidebar-submenu-bg);
+    border-left: 3px solid var(--sidebar-bar);
+}
+
+/* ---- Tiles (home) ---- */
+[data-theme="dark"] .tile {
+    background-color: #231208;
+    border: 1px solid var(--border-color);
+    color: #C8865A;
+}
+[data-theme="dark"] .tile:hover {
+    border-color: var(--color-three);
+}
+[data-theme="dark"] .tile-tittle {
+    border-bottom: 1px solid var(--border-color);
+    color: #E8C9A0;
+}
+[data-theme="dark"] .tile:hover .tile-tittle {
+    background-color: var(--color-three);
+    color: #FFF;
+    border-color: var(--color-three);
+}
+[data-theme="dark"] .tile:hover .tile-icon > i,
+[data-theme="dark"] .tile:hover .tile-icon > p {
+    color: #C8865A;
+}
+
+/* ---- Tablas ---- */
+[data-theme="dark"] .table,
+[data-theme="dark"] .table-dark {
+    background-color: #231208;
+    color: #E8C9A0;
+}
+[data-theme="dark"] .table tbody tr {
+    color: #E8C9A0;
+    background-color: #231208;
+}
+[data-theme="dark"] .table tbody tr:hover {
+    background-color: #2E1810;
+}
+[data-theme="dark"] .table td,
+[data-theme="dark"] .table th {
+    border-color: var(--border-color);
+}
+[data-theme="dark"] .table-dark thead tr {
+    background-color: var(--accent-color);
+}
+[data-theme="dark"] .table-striped tbody tr:nth-of-type(odd) {
+    background-color: #1E0D07;
+}
+
+/* ---- Formularios ---- */
+[data-theme="dark"] .form-neon {
+    background-color: #231208;
+    border: 1px solid var(--border-color);
+}
+[data-theme="dark"] .form-control {
+    background-color: #1A0F08;
+    border-color: var(--border-color);
+    color: #E8C9A0;
+}
+[data-theme="dark"] .form-control:focus {
+    background-color: #2E1810;
+    color: #E8C9A0;
+}
+[data-theme="dark"] .form-control::placeholder {
+    color: #7B6050;
+}
+[data-theme="dark"] select.form-control option {
+    background-color: #231208;
+    color: #E8C9A0;
+}
+[data-theme="dark"] label {
+    color: #C8865A;
+}
+
+/* ---- Tarjetas / cards ---- */
+[data-theme="dark"] .card {
+    background-color: #231208;
+    border: 1px solid var(--border-color);
+    color: #E8C9A0;
+}
+[data-theme="dark"] .card-header {
+    background-color: #2E1810;
+    border-bottom: 1px solid var(--border-color);
+    color: #E8C9A0;
+}
+
+/* ---- Paginación ---- */
+[data-theme="dark"] .page-link {
+    background-color: #231208;
+    border-color: var(--border-color);
+    color: #C8865A;
+}
+[data-theme="dark"] .page-link:hover,
+[data-theme="dark"] .page-link.active {
+    background-color: var(--color-three);
+    color: #FFF;
+}
+[data-theme="dark"] .page-item.disabled .page-link {
+    background-color: #1A0F08;
+    border-color: var(--border-color);
+    color: #5C4030;
+}
+
+/* ---- Login ---- */
+[data-theme="dark"] .login-content {
+    background-color: #231208;
+    border: 1px solid var(--border-color);
+    color: #E8C9A0;
+}
+
+/* ---- Headings y textos ---- */
+[data-theme="dark"] h1, [data-theme="dark"] h2,
+[data-theme="dark"] h3, [data-theme="dark"] h4,
+[data-theme="dark"] h5, [data-theme="dark"] h6 {
+    color: #E8C9A0;
+}
+[data-theme="dark"] p,
+[data-theme="dark"] span,
+[data-theme="dark"] small {
+    color: #C8A880;
+}
+
+/* ---- Botones ---- */
+[data-theme="dark"] .btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+[data-theme="dark"] .btn-outline-secondary {
+    border-color: var(--border-color);
+    color: #C8865A;
+}
+[data-theme="dark"] .btn-danger {
+    background-color: #8B2020;
+    border-color: #8B2020;
+}
+
+/* ---- Page header ---- */
+[data-theme="dark"] .page-header h3,
+[data-theme="dark"] .page-header p {
+    color: #E8C9A0;
+}
+
+/* ---- Nav tabs ---- */
+[data-theme="dark"] .page-nav-tabs li a {
+    color: #C8865A;
+}
+[data-theme="dark"] .page-nav-tabs li a:hover {
+    color: #E8C9A0;
+    border-bottom: 2px solid #E8C9A0;
+}
+
+/* ---- Inputs grupos ---- */
+[data-theme="dark"] .input-group-text {
+    background-color: #2E1810;
+    border-color: var(--border-color);
+    color: #C8865A;
+}
+
+/* ---- Badges ---- */
+[data-theme="dark"] .badge-secondary {
+    background-color: #4A2E18;
+}
+
+/* ============================================
+   BOTÓN TOGGLE MODO OSCURO
+   ============================================ */
+#dark-mode-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color, #D4C4A8);
+    background-color: var(--color-one, #F5F0E8);
+    color: var(--accent-color, #5C3317);
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    transition: all .2s ease-in-out;
+}
+#dark-mode-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+}
+[data-theme="dark"] #dark-mode-toggle {
+    background-color: #2E1810;
+    border-color: #7B4A2D;
+    color: #F5C89A;
+}
